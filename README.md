@@ -123,6 +123,6 @@ MIT License - Because knowledge should be free, and mysteries should be shared.
 
 **Enter the matrix. Solve the mystery. Keep the rewards.**
 
-🔍 [Start Your Investigation](https://morpheus.game)  
-📚 [Read the Case Files](https://docs.morpheus.game)  
-💬 [Join the Detective Squad](https://discord.gg/morpheus)
+🔍 [Start Your Investigation](https://ava-morpheus.vercel.app)  
+📚 [Read the Case Files](https://ava-morpheus.vercel.app/mystery)  
+
